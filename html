@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="nb"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Jæren Fargesenter | Malerarbeid og gulvlegging i Rogaland</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;background:#faf8f2;color:#252e27;font:16px/1.55 Arial,sans-serif}
+a{color:inherit;text-underline-offset:5px}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}button,a{touch-action:manipulation}
+h1,h2,h3,p{margin:0}h1,h2,h3{font:400 clamp(40px,4.3vw,72px)/1.03 Georgia,serif;letter-spacing:-.047em}
+.wrap{width:min(87%,1360px);margin:auto}header,.brand,nav,.row,.options,footer{display:flex;align-items:center}header,footer{justify-content:space-between}
+header{height:88px}.brand{gap:12px;text-decoration:none;font:bold 21px/1.04 Arial;letter-spacing:-.8px}
+.mark{display:flex;gap:3px;transform:skew(-16deg);margin:0 4px}.mark i{width:10px;height:38px;background:#b85331}.mark i:nth-child(2){background:#d7a359}.mark i:last-child{background:#697861}
+nav{gap:3vw}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 25px;border-radius:8px;border:0;background:#a94526;color:white;text-decoration:none;font-weight:600;transition:background .2s}
+.btn:hover{background:#89391f}header .btn{padding:12px 23px}
+.hero{isolation:isolate;position:relative;color:white;background:#302b1e;overflow:hidden}
+.room{position:absolute;inset:0;z-index:-2;--position:center;--size:cover;background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QA6RXhpZgAATU0AKgAAAAgAA1EQAAEAAAABAQAAAFERAAQAAAABAAAAAFESAAQAAAABAAAAAAAAAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAM7B24DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3
+.room:after{content:"";display:block;width:100%;height:100%;background:var(--paint,transparent);mix-blend-mode:color;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221902%22%20height%3D%22827%22%20viewBox%3D%220%200%201902%20827%22%3E%0A%3Cpath%20fill%3D%22white%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0%200H1675L1660%20407%20L1563%20421%20Q1524%20418%201481%20409%20Q1473%20408%201473%20415%20V429%20L1335%20427%20Q1301%20427%201295%20439%20Q1289%20427%201248%20429%20L1082%20437%20L965%20432%20Q928%20431%20929%20464%20C888%20451%20842%20460%20825%20498%20Q817%20515%20819%20606%20L821%20616%20H0%20Z%20M1205%2033%20H1617%20V386%20H1205%20Z%22%2F%3E%0A%3C%2Fsvg%3E") var(--position) / var(--size) no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221902%22%20height%3D%22827%22%20viewBox%3D%220%200%201902%20827%22%3E%0A%3Cpath%20fill%3D%22white%22%20fill-rule%3D%22evenodd%2
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#12120e66,transparent 68%),linear-gradient(transparent 74%,#140f0c70)}
+.inside{padding:clamp(70px,7.2vw,132px) 0 36px;min-height:clamp(555px,44vw,850px);display:flex;flex-direction:column;align-items:flex-start}
+.tag{text-transform:uppercase;font-weight:bold;letter-spacing:.15em;font-size:14px}
+h1{font-size:clamp(64px,6.55vw,120px);line-height:.98;margin:22px 0}h1 em{font-weight:400;color:#ffe1ba}
+.intro{font-size:clamp(17px,1.34vw,23px);max-width:24em;text-wrap:balance}
+.row{gap:26px;margin-top:28px}.row a{font-weight:600}.hero .btn{background:#faf8ef;color:#292b23}.hero .btn:hover{background:#ffdfbb}
+.options{gap:11px;margin-top:auto;padding-top:52px;flex-wrap:wrap;text-shadow:0 1px 4px #20190e}
+.options button{width:31px;height:31px;border-radius:50%;border:1px solid #ffffff8c;background:var(--swatch)}
+.options [aria-pressed=true]{outline:2px solid white;outline-offset:3px}
+.options span{margin-right:8px}.options output{margin-left:5px;font-size:15px}
+section.wrap{padding-block:clamp(55px,6vw,100px)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:34px}
+.photo{aspect-ratio:1.62;background:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QA6RXhpZgAATU0AKgAAAAgAA1EQAAEAAAABAQAAAFERAAQAAAABAAAAAFESAAQAAAABAAAAAAAAAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCAN3Bu4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD1I/vJCM7VHfP1yatRokZHmuAoU
+article+article .photo{background-position:right center}h3{font-size:clamp(32px,3vw,49px);margin:24px 0 12px}
+article p{max-width:48ch;color:#51584f;font-size:18px}.link{background:none;border:0;padding:0 0 3px;border-bottom:1px solid;margin-top:20px;font-weight:bold}
+.contact{background:#26372e;color:#faf8f2;padding-block:70px}.contact .grid{margin-top:0}.contact h2{margin:14px 0 22px}.contact p{max-width:41ch}.contact .btn{margin-top:24px}
+address{font-style:normal;display:grid;align-content:center}address a{display:block;padding:16px 0;border-bottom:1px solid #ffffff50;font-size:clamp(17px,1.6vw,25px);text-decoration:none}address a:hover{text-decoration:underline}
+footer{padding:24px 0;gap:20px;flex-wrap:wrap;font-size:14px}
+dialog{background:#faf8f2;color:inherit;width:min(92vw,510px);border:0;border-radius:16px;padding:32px}dialog::backdrop{background:#101c17ad}
+dialog h2{font-size:40px;margin:14px 0}dialog p{font-size:16px}label{display:block;margin:16px 0;font-weight:bold}
+input,select,textarea{display:block;width:100%;padding:10px;border-radius:6px;border:1px solid #babeb4;margin-top:5px;background:white;font-weight:400}textarea{resize:vertical}
+.close{position:absolute;top:8px;right:12px;font-size:29px;background:none;border:0}dialog .btn{width:100%;margin-bottom:12px}
+@media(max-width:850px){nav{display:none}.wrap{width:89%}.inside{padding-top:55px}.room{--position:44% center}.hero:before{background:linear-gradient(90deg,#140f0a99,transparent),linear-gradient(transparent 65%,#16110dc9)}.intro{max-width:20em}}
+@media(max-width:650px){
+header{height:72px}.brand{font-size:17px;gap:8px}.mark i{height:32px;width:8px}header .btn{font-size:15px;padding:10px 14px}
+.hero{background:#302919}.room{--position:67% bottom;--size:auto 100%;height:100%}
+.hero:before{background:linear-gradient(#17170fd9,#17150e85 52%,#17150e12 71%,#15120cbd)}
+.inside{min-height:620px;padding:50px 0 24px}h1{font-size:clamp(48px,13vw,74px)}.tag{font-size:12px}
+.row{gap:18px}.btn{padding:13px 18px}.options{gap:10px}.options span{width:100%;margin-bottom:4px}.options output{font-size:14px}
+.grid{grid-template-columns:1fr;gap:42px}.photo{aspect-ratio:1.35}dialog{padding:24px}.contact{padding-block:48px}footer{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.room:after{transition:background-color .55s ease;mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221902%22%20height%3D%22827%22%20viewBox%3D%220%200%201902%20827%22%3E%0A%3Cpath%20fill%3D%22white%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0%200H1675L1660%20407%20L1563%20421%20Q1524%20418%201481%20409%20Q1473%20408%201473%20415%20V429%20L1335%20427%20Q1301%20427%201295%20439%20Q1289%20427%201248%20429%20L1082%20437%20L965%20432%20Q928%20431%20929%20464%20C888%20451%20842%20460%20825%20498%20Q817%20515%20819%20606%20L821%20616%20H0%20Z%20M1205%2033%20H1617%20V386%20H1205%20Z%22%2F%3E%0A%3C%2Fsvg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20width%3D%221902%22%20height%3D%22827%22%3E%3Cimage%20x%3D%22840%22%20y%3D%2295%22%20width%3D%22450%22%20height%3D%22350%22%20xlink%3Ahref%3D%22data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAA
+body:has(dialog[open]){overflow:hidden}
+dialog{width:min(94vw,600px);max-height:94dvh;padding:clamp(20px,4vw,36px)}
+dialog h2{margin-top:0}dialog p{color:#50594f}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 6px}
+label{margin:0;font-size:14px}input,textarea,select{font-size:16px;min-width:0;color:#252e27}
+textarea,select{resize:vertical}form .wide,form button{grid-column:1/-1}
+:focus-visible{outline:3px solid #bc642e;outline-offset:3px}
+dialog a{display:block;text-align:center}
+.options button,.btn{transition:transform .22s,background .22s}
+@media(hover:hover){.options button:hover,.btn:hover{transform:translateY(-2px)}}
+@media(max-width:650px){form{grid-template-columns:100%;gap:10px}.room{--position:73% bottom}.row{flex-wrap:wrap}.options output{min-width:76px}.options{gap:12px}header .btn{padding:10px}.contact a{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*,*:after{transition:none!important}}
+</style></head>
+<body id="topp">
+<header class="wrap"><a class="brand" href="#topp"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Jæren<br>Fargesenter</a>
+<nav><a href="#tjenester">Tjenester</a><a href="#farger">Prøv farger</a><a href="#kontakt">Kontakt oss</a></nav>
+<button class="btn" data-service="Annet">Be om tilbud</button></header>
+<main>
+<section class="hero" id="farger"><div class="room"></div><div class="wrap inside">
+<p class="tag">Nærbø &nbsp; · &nbsp; Hele Rogaland</p>
+<h1>Fra gulv<br>til <em>farger.</em></h1>
+<p class="intro">Vi maler og legger gulv for privatpersoner og bedrifter i hele Rogaland.</p>
+<div class="row"><button class="btn" data-service="Annet">Be om tilbud</button><a href="#tjenester">Se tjenester</a></div>
+<div class="options" role="group" aria-label="Velg veggfarge"><span>Prøv en veggfarge</span>
+<button style="--swatch:#746946" aria-label="Oliven" aria-pressed="true"></button>
+<button style="--swatch:#bd7152" aria-label="Terrakotta" aria-pressed="false"></button>
+<button style="--swatch:#73949c" aria-label="Fjordblå" aria-pressed="false"></button>
+<button style="--swatch:#91a68b" aria-label="Salvie" aria-pressed="false"></button>
+<output>Oliven</output></div>
+</div></section>
+<section class="wrap" id="tjenester"><h2>Våre tjenester</h2>
+<div class="grid"><article><div class="photo"></div><h3>Malerarbeid</h3><p>Skal du fornye ett rom eller male hele boligen? Fortell oss hvilke flater du vil ha malt og hvor stort området er.</p><button class="link" data-service="Malerarbeid">Be om pris på maling</button></article>
+<article><div class="photo"></div><h3>Gulvlegging</h3><p>Trenger du nytt gulv hjemme eller på jobb? Si litt om rommet, antall kvadratmeter og hva slags gulv du ser for deg.</p><button class="link" data-service="Gulvlegging">Be om pris på gulvlegging</button></article></div></section>
+<section class="contact" id="kontakt"><div class="wrap grid"><div><p class="tag">Jæren Fargesenter</p><h2>Besøk oss på Nærbø</h2><p>Ta med en fargeprøve eller et bilde av rommet, så kan vi snakke om hva som passer hos deg.</p><button class="btn" data-service="Annet">Be om tilbud</button></div>
+<address><a href="https://www.google.com/maps/search/?api=1&amp;query=Jadarvegen+6A+4365+N%C3%A6rb%C3%B8">Jadarvegen 6A, 4365 Nærbø</a><a href="tel:+4747496251">474 96 251</a><a href="mailto:post@jarenfargesenter.no">post@jarenfargesenter.no</a></address></div></section>
+</main>
+<footer class="wrap"><span>Jæren Fargesenter AS · Org.nr. 927 332 477</span><span>Nettsideforslag · Bilder og farger er illustrasjoner</span></footer>
+<dialog aria-labelledby="title"><button class="close" aria-label="Lukk">×</button>
+<h2 id="title">Be om tilbud</h2><p>Du får et utkast i e-postappen din. Der kan du legge ved bilder før du sender.</p>
+<form>
+<label>Navn og etternavn<input autofocus name="customer" autocomplete="name" required pattern=".*\S.*" maxlength="80"></label>
+<label>E-post<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+<label>Telefon (valgfritt)<input name="phone" type="tel" autocomplete="tel" maxlength="24"></label>
+<label>Sted<input name="place" required pattern=".*\S.*" maxlength="70" placeholder="F.eks. Bryne"></label>
+<label class="wide">Hva trenger du hjelp til?<select name="service"><option>Malerarbeid</option><option>Gulvlegging</option><option>Maling og gulvlegging</option><option>Annet</option></select></label>
+<label class="wide">Beskrivelse<textarea name="details" maxlength="600" rows="3" required placeholder="Omtrent hvor stort er rommet, og når ønsker du å starte?"></textarea></label>
+<button class="btn">Åpne e-postutkast</button></form><a href="tel:+4747496251">Eller ring 474 96 251</a></dialog>
+<script>
+const dialog=document.querySelector('dialog');
+const form=document.querySelector('form');
+document.querySelectorAll('[data-service]').forEach(button=>{
+  button.onclick=()=>{form.elements.service.value=button.dataset.service;dialog.showModal();dialog.scrollTop=0};
+});
+document.querySelector('.close').onclick=()=>dialog.close();
+form.onsubmit=event=>{
+  event.preventDefault();
+  const fields=form.elements;
+  const subject='Tilbudsforespørsel – '+fields.service.value;
+  const body=['Hei!', '', 'Jeg ønsker et tilbud på prosjektet mitt i '+fields.place.value+'.',fields.details.value,'','Vennlig hilsen',fields.customer.value.trim(),'E-post: '+fields.email.value.trim(),fields.phone.value.trim()?'Telefon: '+fields.phone.value.trim():''].join('\n');
+  location.href='mailto:post@jarenfargesenter.no?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+};
+const colors=document.querySelectorAll('.options button');
+colors.forEach((button,index)=>{
+  button.onclick=()=>{
+    colors.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+    document.querySelector('.room').style.setProperty('--paint',index?button.style.getPropertyValue('--swatch'):'transparent');
+    document.querySelector('output').textContent=button.getAttribute('aria-label');
+  };
+});
+</script></body></html>
